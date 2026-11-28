@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Node and Vite
+node_modules/
+/Frontend/dist/
+
+# Generated logs
+*.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
